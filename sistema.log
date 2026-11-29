@@ -1,0 +1,59 @@
+2026-11-28 23:53:32,209 - INFO - Cliente registrado: C001
+2026-11-28 23:53:32,209 - ERROR - Registro incorrecto: El nombre no puede estar vacio.
+2026-11-28 23:53:32,210 - INFO - Servicio agregado: S001
+2026-11-28 23:53:32,210 - INFO - Servicio agregado: S002
+2026-11-28 23:53:32,210 - INFO - Servicio agregado: S003
+2026-11-28 23:53:32,210 - ERROR - Servicio incorrecto: El precio debe ser mayor que cero.
+2026-11-28 23:53:32,211 - INFO - Reserva creada: R001
+2026-11-28 23:53:32,211 - ERROR - Reserva fallida: No se encontro el cliente.
+2026-11-28 23:53:32,211 - INFO - Reserva R001 confirmada.
+2026-11-28 23:53:32,212 - INFO - Reserva R001 procesada. Total: 100000.0
+2026-11-28 23:53:32,212 - INFO - Finalizo el intento de procesamiento de la reserva R001.
+2026-11-28 23:53:32,212 - ERROR - Cancelacion no permitida: No se puede cancelar una reserva procesada.
+2026-11-28 23:53:32,213 - ERROR - Error en calculo: Descuento no valido.
+2026-11-28 23:53:32,213 - ERROR - Duracion incorrecta: La duracion del alquiler debe ser mayor que cero.
+2026-11-29 00:01:18,136 - INFO - Cliente C001 registrado.
+2026-11-29 00:01:18,136 - ERROR - Error en registro de cliente: El nombre no puede estar vacio.
+2026-11-29 00:01:18,137 - INFO - Servicio S001 registrado.
+2026-11-29 00:01:18,137 - INFO - Servicio S002 registrado.
+2026-11-29 00:01:18,137 - INFO - Servicio S003 registrado.
+2026-11-29 00:01:18,137 - ERROR - Error al crear servicio: El precio debe ser mayor que cero.
+2026-11-29 00:01:18,137 - INFO - Reserva R001 creada.
+2026-11-29 00:01:18,138 - ERROR - Error al crear reserva: No se encontro el cliente.
+2026-11-29 00:01:18,138 - INFO - Reserva R001 confirmada.
+2026-11-29 00:01:18,138 - INFO - Reserva R001 procesada.
+2026-11-29 00:01:18,138 - INFO - Finalizo el intento de procesamiento de R001.
+2026-11-29 00:01:18,139 - ERROR - Error al cancelar reserva: No se puede cancelar esta reserva.
+2026-11-29 00:01:18,139 - ERROR - Error en calculo: El descuento debe estar entre 0 y 100.
+2026-11-29 00:01:18,139 - ERROR - Error en duracion: La duracion debe ser mayor que cero.
+2026-11-29 00:01:18,140 - ERROR - Servicio no disponible: No se encontro el servicio solicitado.
+2026-11-29 00:01:20,668 - INFO - Cliente C001 registrado.
+2026-11-29 00:01:20,669 - ERROR - Error en registro de cliente: El nombre no puede estar vacio.
+2026-11-29 00:01:20,669 - INFO - Servicio S001 registrado.
+2026-11-29 00:01:20,669 - INFO - Servicio S002 registrado.
+2026-11-29 00:01:20,669 - INFO - Servicio S003 registrado.
+2026-11-29 00:01:20,669 - ERROR - Error al crear servicio: El precio debe ser mayor que cero.
+2026-11-29 00:01:20,670 - INFO - Reserva R001 creada.
+2026-11-29 00:01:20,670 - ERROR - Error al crear reserva: No se encontro el cliente.
+2026-11-29 00:01:20,670 - INFO - Reserva R001 confirmada.
+2026-11-29 00:01:20,670 - INFO - Reserva R001 procesada.
+2026-11-29 00:01:20,671 - INFO - Finalizo el intento de procesamiento de R001.
+2026-11-29 00:01:20,671 - ERROR - Error al cancelar reserva: No se puede cancelar esta reserva.
+2026-11-29 00:01:20,671 - ERROR - Error en calculo: El descuento debe estar entre 0 y 100.
+2026-11-29 00:01:20,671 - ERROR - Error en duracion: La duracion debe ser mayor que cero.
+2026-11-29 00:01:20,672 - ERROR - Servicio no disponible: No se encontro el servicio solicitado.
+2026-11-29 00:05:26,166 - INFO - Cliente C001 registrado.
+2026-11-29 00:05:26,167 - ERROR - Error en registro de cliente: El nombre no puede estar vacio.
+2026-11-29 00:05:26,167 - INFO - Servicio S001 registrado.
+2026-11-29 00:05:26,167 - INFO - Servicio S002 registrado.
+2026-11-29 00:05:26,168 - INFO - Servicio S003 registrado.
+2026-11-29 00:05:26,168 - ERROR - Error al crear servicio: El precio debe ser mayor que cero.
+2026-11-29 00:05:26,168 - INFO - Reserva R001 creada.
+2026-11-29 00:05:26,168 - ERROR - Error al crear reserva: No se encontro el cliente.
+2026-11-29 00:05:26,168 - INFO - Reserva R001 confirmada.
+2026-11-29 00:05:26,168 - INFO - Reserva R001 procesada.
+2026-11-29 00:05:26,168 - INFO - Finalizo el intento de procesamiento de R001.
+2026-11-29 00:05:26,169 - ERROR - Error al cancelar reserva: No se puede cancelar esta reserva.
+2026-11-29 00:05:26,169 - ERROR - Error en calculo: El descuento debe estar entre 0 y 100.
+2026-11-29 00:05:26,169 - ERROR - Error en duracion: La duracion debe ser mayor que cero.
+2026-11-29 00:05:26,170 - ERROR - Servicio no disponible: No se encontro el servicio solicitado.
